@@ -2,6 +2,10 @@
 
 quit -sim
 
+vmap -del work
+vlib work
+vmap work work
+
 vcom memory.vhd
 vcom register_file.vhd
 vcom if_stage.vhd
