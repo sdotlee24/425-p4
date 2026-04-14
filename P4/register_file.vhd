@@ -53,13 +53,13 @@ BEGIN
     -- 1. If WB is writing the same register ID is reading, we forward this data to the input (rs1, rs2) registers so that they dont need to wait.
     -- 2. Make sure x0 always returns 0
     -- ==========================
-    rs1_data <= (OTHERS => '0') WHEN rs1_addr = "00000"
-        ELSE rd_data WHEN (rd_write = '1' AND rd_addr = rs1_addr) -- we forward the write data to the read instruction
-        ELSE regs(to_integer(unsigned(rs1_addr)));
+    rs1_data <= (OTHERS => '0') WHEN rs1_addr = "00000" ELSE
+                rd_data WHEN (rd_write = '1' AND rd_addr = rs1_addr) ELSE
+                regs(to_integer(unsigned(rs1_addr)));
 
-    rs2_data <= (OTHERS => '0') WHEN rs2_addr = "00000"
-        ELSE rd_data WHEN (rd_write = '1' AND rd_addr = rs2_addr) -- we forward the write data to the read instruction
-        ELSE regs(to_integer(unsigned(rs2_addr)));
+    rs2_data <= (OTHERS => '0') WHEN rs2_addr = "00000" ELSE
+                rd_data WHEN (rd_write = '1' AND rd_addr = rs2_addr) ELSE  -- forward write data to read instr
+                regs(to_integer(unsigned(rs2_addr)));
 
     -- for register_file output file
     dump_data <= (OTHERS => '0') WHEN dump_addr = "00000"

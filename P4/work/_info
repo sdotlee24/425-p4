@@ -22,9 +22,9 @@ Vz?fnjJUI`6i9N=BfQeC>b2
 !s100 iK555NlS7c7S_6=c;3Tai0
 Z7 OV;C;10.5b;63
 32
-Z8 !s110 1776197368
+Z8 !s110 1776200534
 !i10b 1
-Z9 !s108 1776197368.000000
+Z9 !s108 1776200534.000000
 Z10 !s90 -reportprogress|300|cpu.vhd|
 Z11 !s107 cpu.vhd|
 !i113 1
@@ -224,11 +224,11 @@ V05ObAM8QnB]7Ij^l5L;zb2
 !s100 @iEg:aQdQc]eATfETV8D_3
 R7
 32
-Z38 !s110 1776197367
+R8
 !i10b 1
-Z39 !s108 1776197367.000000
-Z40 !s90 -reportprogress|300|memory.vhd|
-Z41 !s107 memory.vhd|
+R9
+Z38 !s90 -reportprogress|300|memory.vhd|
+Z39 !s107 memory.vhd|
 !i113 1
 R12
 Artl
@@ -242,21 +242,21 @@ VjQd8VanVV<VzCzYdI1g0Z1
 !s100 b=9VCVh`FSW13L3aDjWA?2
 R7
 32
-R38
+R8
 !i10b 1
+R9
+R38
 R39
-R40
-R41
 !i113 1
 R12
 Eregister_file
-R1
+Z40 w1776200136
 R2
 R3
 R4
 R0
-Z42 8register_file.vhd
-Z43 Fregister_file.vhd
+Z41 8register_file.vhd
+Z42 Fregister_file.vhd
 l0
 L8
 VY]VzH<`[UiF2WL>HUWlLF3
@@ -265,9 +265,9 @@ R7
 32
 R8
 !i10b 1
-R39
-Z44 !s90 -reportprogress|300|register_file.vhd|
-Z45 !s107 register_file.vhd|
+R9
+Z43 !s90 -reportprogress|300|register_file.vhd|
+Z44 !s107 register_file.vhd|
 !i113 1
 R12
 Abehavioral
@@ -277,26 +277,26 @@ R4
 R26
 l37
 L32
-VTC59468:R2D2hiNnIaoih0
-!s100 o5B0kEG2`V>Wb<[eV]IUB1
+VJLCG::IOlPc^R^XP_^PI81
+!s100 HNi_WQMRjVk:n11CU4CSA2
 R7
 32
 R8
 !i10b 1
-R39
+R9
+R43
 R44
-R45
 !i113 1
 R12
 Etestbench
 R1
-Z46 DPx4 ieee 16 std_logic_textio 0 22 V5TSK`;aJKC<l]CEg1>mz1
+Z45 DPx4 ieee 16 std_logic_textio 0 22 V5TSK`;aJKC<l]CEg1>mz1
 R2
 R3
 R4
 R0
-Z47 8testbench.vhd
-Z48 Ftestbench.vhd
+Z46 8testbench.vhd
+Z47 Ftestbench.vhd
 l0
 L9
 VMWHg7dVe_JeZKfMObf;723
@@ -306,27 +306,27 @@ R7
 R8
 !i10b 1
 R9
-Z49 !s90 -reportprogress|300|testbench.vhd|
-Z50 !s107 testbench.vhd|
+Z48 !s90 -reportprogress|300|testbench.vhd|
+Z49 !s107 testbench.vhd|
 !i113 1
 R12
 Abehavioral
 R17
-R46
+R45
 R2
 R3
 R4
-DEx4 work 9 testbench 0 22 MWHg7dVe_JeZKfMObf;723
+Z50 DEx4 work 9 testbench 0 22 MWHg7dVe_JeZKfMObf;723
 l35
 L12
-V6Tl_W>TlUiSWAfVSJaehI2
-!s100 _cSXPFGGMSMg6CdYDdPMJ0
+Z51 V6Tl_W>TlUiSWAfVSJaehI2
+Z52 !s100 _cSXPFGGMSMg6CdYDdPMJ0
 R7
 32
 R8
 !i10b 1
 R9
+R48
 R49
-R50
 !i113 1
 R12

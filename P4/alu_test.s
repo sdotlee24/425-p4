@@ -12,4 +12,5 @@ slli x4, x2, 1        # Shift 10 left by 1 (x4 should equal 20)
 # Test Logic
 xori x5, x2, 15       # 10 XOR 15 (x5 should equal 5)
 
-stop: j stop # x3 is 10, x4 is 20, and x5 is 5 at the end of this program
+stop: 
+j stop                # x3 is 10, x4 is 20, and x5 is 5 at the end
